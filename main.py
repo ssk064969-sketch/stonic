@@ -1,0 +1,1 @@
+print("Stonic chal gaya")
